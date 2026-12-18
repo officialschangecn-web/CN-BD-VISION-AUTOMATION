@@ -31,4 +31,7 @@ response = client.models.generate_content(
     contents=prompt
 )
 
-print(response.text)
+with open("script.txt", "w", encoding="utf-8") as f:
+    f.write(response.text)
+
+print("Script saved successfully!")
